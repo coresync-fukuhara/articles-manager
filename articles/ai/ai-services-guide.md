@@ -1,9 +1,9 @@
 <!--
-title:   【AI入門②】ChatGPT・Claude・Gemini は何が違う？「サービス」の見分け方と選び方
+title:   同じモデルでも別物？AIサービスを選ぶ前に見る4つの軸
 tags:    AI,生成AI,ChatGPT,Claude,Gemini
 private: true
 -->
-# 【AI入門②】ChatGPT・Claude・Gemini は何が違う？「サービス」の見分け方と選び方
+# 同じモデルでも別物？AIサービスを選ぶ前に見る4つの軸
 
 ## TL;DR
 

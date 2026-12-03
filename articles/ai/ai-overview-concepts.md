@@ -1,9 +1,9 @@
 <!--
-title:   【AI入門①】ChatGPT から約4年。AI・生成 AI・モデル・サービスの違いを図で整理する
+title:   ChatGPT と GPT は別物？AI・生成AI・モデル・サービスの違いを図で整理
 tags:    AI,生成AI,LLM,ChatGPT,Claude
 private: true
 -->
-# 【AI入門①】ChatGPT から約4年。AI・生成 AI・モデル・サービスの違いを図で整理する
+# ChatGPT と GPT は別物？AI・生成AI・モデル・サービスの違いを図で整理
 
 ## TL;DR
 
